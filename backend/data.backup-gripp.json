@@ -1,0 +1,198 @@
+{
+  "articles": [
+    {
+      "slug": "gripp-nima",
+      "category": "umumiy",
+      "title_uz": "Gripp va ARVI nima?",
+      "title_ru": "Что такое грипп и ОРВИ?",
+      "summary_uz": "Gripp va o'tkir respirator virusli infeksiyalar (ARVI) — nafas yo'llarini zararlaydigan, havo-tomchi yo'li bilan tez tarqaladigan kasalliklar.",
+      "summary_ru": "Грипп и острые респираторные вирусные инфекции (ОРВИ) — болезни дыхательных путей, быстро передающиеся воздушно-капельным путём.",
+      "body_uz": "Gripp gripp virusi (A, B turlari) qo'zg'atadi. ARVI esa rinovirus, koronavirus, adenovirus kabi yuzlab viruslar sabab bo'ladi.\n\nYuqish yo'llari:\n- Yo'talganda va aksirganda havo orqali\n- Kasal odam bilan yaqin muloqot\n- Virus bor yuzalarga tegib, qo'lni yuz (burun, og'iz, ko'z)ga tekkizish\n\nKasallik ko'pincha kuz va qish mavsumlarida avj oladi. Bolalar, keksalar, homilador ayollar va surunkali kasalligi borlar uchun asoratlar xavfi yuqori.",
+      "body_ru": "Грипп вызывается вирусами гриппа (типы A, B). ОРВИ вызывают сотни вирусов: риновирусы, коронавирусы, аденовирусы и др.\n\nПути передачи:\n- Воздушно-капельный (кашель, чихание)\n- Тесный контакт с больным\n- Через загрязнённые поверхности и руки (нос, рот, глаза)\n\nВспышки чаще бывают осенью и зимой. Риск осложнений выше у детей, пожилых, беременных и людей с хроническими болезнями.",
+      "id": 1,
+      "created_at": "2026-12-09T08:53:09.693Z",
+      "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=80",
+      "imageAlt_uz": "Tibbiy niqob va sog‘liqni saqlash vositalari",
+      "imageAlt_ru": "Медицинская маска и средства защиты",
+      "points_uz": [
+        "Gripp: keskin boshlanish, 38°C+ isitma, kuchli holsizlik.",
+        "ARVI: burun bitishi, aksirish, tomoq og‘rig‘i.",
+        "Ikkalasi ham havo-tomchi yo‘li orqali yuqadi."
+      ],
+      "points_ru": [
+        "Грипп: резкое начало, температура 38°C+, сильная слабость.",
+        "ОРВИ: заложенность носа, чихание, боль в горле.",
+        "Оба передаются воздушно-капельным путём."
+      ]
+    },
+    {
+      "slug": "gripp-belgilari",
+      "category": "belgilar",
+      "title_uz": "Gripp va ARVI belgilari",
+      "title_ru": "Симптомы гриппа и ОРВИ",
+      "summary_uz": "Gripp odatda keskin boshlanadi va og'ir kechadi, shamollash (ARVI) esa sekinroq rivojlanadi.",
+      "summary_ru": "Грипп начинается остро и протекает тяжелее, ОРВИ развивается постепенно.",
+      "body_uz": "Gripp belgilari:\n- Birdan harorat 38–40°C ga ko'tarilishi\n- Qaltirash, kuchli bosh og'rig'i\n- Mushak va bo'g'imlarda og'riq\n- Qattiq holsizlik\n- Quruq yo'tal\n\nARVI belgilari:\n- Burun bitishi va oqishi\n- Tomoq qirishishi\n- Aksirish\n- Past yoki o'rtacha harorat\n\nDarhol shifokorga murojaat qiling: nafas qisilishi, ko'krakda og'riq, 3 kundan ortiq yuqori harorat, ongning buzilishi, bolada ko'p uxlash yoki suyuqlik ichmaslik.",
+      "body_ru": "Симптомы гриппа:\n- Резкий подъём температуры до 38–40°C\n- Озноб, сильная головная боль\n- Боль в мышцах и суставах\n- Выраженная слабость\n- Сухой кашель\n\nСимптомы ОРВИ:\n- Заложенность и насморк\n- Першение в горле\n- Чихание\n- Невысокая температура\n\nСрочно к врачу: одышка, боль в груди, температура более 3 дней, спутанность сознания, у ребёнка — сонливость или отказ от питья.",
+      "id": 2,
+      "created_at": "2026-12-09T08:53:09.694Z",
+      "image": "https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?auto=format&fit=crop&w=900&q=80",
+      "imageAlt_uz": "Harorat o‘lchash va simptomlarni tekshirish",
+      "imageAlt_ru": "Измерение температуры и проверка симптомов",
+      "points_uz": [
+        "Grippda 38–40°C isitma va mushak og‘rig‘i birdan boshlanadi.",
+        "ARVIda tomoq qirishishi va tumov sekin rivojlanadi.",
+        "Nafas qisishi yoki 3 kundan ortiq isitma bo‘lsa, shifokorga murojaat qiling."
+      ],
+      "points_ru": [
+        "При гриппе температура 38–40°C и ломота начинаются резко.",
+        "При ОРВИ першение в горле и насморк развиваются постепенно.",
+        "При одышке или температуре более 3 дней обратитесь к врачу."
+      ]
+    },
+    {
+      "slug": "gripp-oldini-olish",
+      "category": "oldini-olish",
+      "title_uz": "Gripp va ARVIning oldini olish",
+      "title_ru": "Профилактика гриппа и ОРВИ",
+      "summary_uz": "Oddiy gigiyena qoidalari va emlash kasallanish xavfini sezilarli kamaytiradi.",
+      "summary_ru": "Простые правила гигиены и вакцинация существенно снижают риск заболеть.",
+      "body_uz": "1. Emlanish — har yili kuzda gripp vaksinasi eng samarali himoya.\n2. Qo'llarni sovun bilan kamida 20 soniya yuving.\n3. Yuzga (ko'z, burun, og'iz) qo'l tekkizmang.\n4. Yo'talganda va aksirganda og'iz-burunni salfetka yoki tirsak bilan yoping.\n5. Kasal odamlardan 1–2 metr masofa saqlang; gavjum joylarda niqob taqing.\n6. Xonani kuniga bir necha marta shamollating, nam latta bilan artib turing.\n7. To'liq uyqu (7–8 soat), sabzavot-mevaga boy ovqat, harakat va toza havoda sayr.\n8. Kasal bo'lsangiz uyda qoling — boshqalarga yuqtirmang.\n9. Suv ko'p iching, C va D vitamini yetishmasligiga e'tibor bering.",
+      "body_ru": "1. Вакцинация — ежегодная прививка от гриппа осенью самая эффективная защита.\n2. Мойте руки с мылом не менее 20 секунд.\n3. Не трогайте лицо (глаза, нос, рот) руками.\n4. При кашле и чихании прикрывайте нос и рот салфеткой или локтем.\n5. Держите дистанцию 1–2 метра от больных; в людных местах носите маску.\n6. Проветривайте помещение, проводите влажную уборку.\n7. Полноценный сон (7–8 часов), питание с овощами и фруктами, активность, прогулки.\n8. При болезни оставайтесь дома — не заражайте других.\n9. Пейте больше воды, следите за уровнем витаминов C и D.",
+      "id": 3,
+      "created_at": "2026-12-09T08:53:09.700Z",
+      "image": "https://images.unsplash.com/photo-1584483766114-2cea6facdf57?auto=format&fit=crop&w=900&q=80",
+      "imageAlt_uz": "Qo‘l yuvish va grippdan himoyalanish",
+      "imageAlt_ru": "Мытьё рук и профилактика гриппа",
+      "points_uz": [
+        "Har yili kuzda grippga qarshi emlaning.",
+        "Qo‘llarni sovun bilan kamida 20 soniya yuving.",
+        "Xonani kuniga bir necha marta shamollating."
+      ],
+      "points_ru": [
+        "Делайте прививку от гриппа каждую осень.",
+        "Мойте руки с мылом не менее 20 секунд.",
+        "Проветривайте помещение несколько раз в день."
+      ]
+    },
+    {
+      "slug": "gripp-davolash",
+      "category": "davolash",
+      "title_uz": "Kasallanganda nima qilish kerak?",
+      "title_ru": "Что делать, если заболели?",
+      "summary_uz": "Uyda parvarish qoidalari va qilmaslik kerak bo'lgan xatolar.",
+      "summary_ru": "Правила домашнего ухода и частые ошибки.",
+      "body_uz": "- Yotoq rejimiga rioya qiling va dam oling.\n- Iliq suyuqlik ko'p iching (choy, kompot, suv).\n- Xonani shamollating va havo namligini saqlang.\n- Harorat yuqori bo'lsa, shifokor maslahati bilan harorat tushiruvchi vositalardan foydalaning.\n- Antibiotiklar virusga ta'sir qilmaydi — o'zboshimchalik bilan ichmang.\n- Bolalarga aspirin bermang.\n\nEslatma: bu sayt umumiy ma'lumot beradi va shifokor maslahatining o'rnini bosmaydi.",
+      "body_ru": "- Соблюдайте постельный режим.\n- Пейте много тёплой жидкости (чай, компот, вода).\n- Проветривайте и увлажняйте воздух.\n- При высокой температуре применяйте жаропонижающие по совету врача.\n- Антибиотики не действуют на вирусы — не принимайте самостоятельно.\n- Не давайте детям аспирин.\n\nВажно: сайт носит информационный характер и не заменяет консультацию врача.",
+      "id": 4,
+      "created_at": "2026-12-09T08:53:09.701Z",
+      "image": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=900&q=80",
+      "imageAlt_uz": "Issiq choy va uyda dam olish muhiti",
+      "imageAlt_ru": "Тёплое питьё и домашний уход",
+      "points_uz": [
+        "Ko‘proq iliq suv, choy yoki suyuqlik iching.",
+        "Xonani tez-tez shamollating, havo qurib ketmasin.",
+        "Antibiotikni faqat shifokor tayinlasa iching."
+      ],
+      "points_ru": [
+        "Пейте больше тёплой воды, чая или морса.",
+        "Чаще проветривайте комнату и увлажняйте воздух.",
+        "Принимайте антибиотики только по назначению врача."
+      ]
+    },
+    {
+      "slug": "bolalarda-gripp",
+      "category": "bolalar",
+      "title_uz": "Bolalarda gripp va ARVI",
+      "title_ru": "Грипп и ОРВИ у детей",
+      "summary_uz": "Bolalar kasallikka tez beriladi. Ota-onalar nimalarga e'tibor berishi va qachon shifokorga olib borishi kerak.",
+      "summary_ru": "Дети болеют чаще. На что обращать внимание родителям и когда вести ребёнка к врачу.",
+      "body_uz": "Bolalar yilda 6–8 martagacha ARVI bilan og'rishi mumkin — bu me'yor hisoblanadi.\n\nParvarish:\n- Ko'proq iliq ichimlik bering, ovqatni majburlamang\n- Burunni tuzli eritma bilan yuving\n- Xonani shamollating, havo namligini saqlang\n- Aspirin bermang (Reye sindromi xavfi)\n\nShifokorga zudlik bilan olib boring:\n- 3 oygacha bolada har qanday harorat\n- Nafas olish qiyinlashishi yoki tez nafas\n- Haddan tashqari uyquchanlik, ichmaslik\n- Teri ko'karishi, tutqanoq\n- Harorat 3 kundan ortiq tushmasa",
+      "body_ru": "Дети могут болеть ОРВИ до 6–8 раз в год — это норма.\n\nУход:\n- Давайте больше тёплого питья, не заставляйте есть\n- Промывайте нос солевым раствором\n- Проветривайте и увлажняйте воздух\n- Не давайте аспирин (риск синдрома Рея)\n\nСрочно к врачу:\n- Любая температура у ребёнка младше 3 месяцев\n- Затруднённое или учащённое дыхание\n- Чрезмерная сонливость, отказ от питья\n- Синюшность кожи, судороги\n- Температура держится более 3 дней",
+      "reviewer": "",
+      "reviewer_title": "",
+      "updated_at": "2026-12-09T09:35:57.685Z",
+      "id": 5,
+      "created_at": "2026-12-09T09:35:57.686Z",
+      "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80",
+      "imageAlt_uz": "Shifokor maslahati va bolalar salomatligi",
+      "imageAlt_ru": "Консультация врача и здоровье детей",
+      "points_uz": [
+        "Tez-tez iliq suyuqlik taklif qiling.",
+        "Nafas tezlashsa yoki bola holsizlansa, shifokorga murojaat qiling.",
+        "Bolalarga aspirin bermang, dorilarni dozaga qat’iy rioya qilib bering."
+      ],
+      "points_ru": [
+        "Чаще предлагайте ребёнку тёплое питьё.",
+        "При учащённом дыхании или вялости обратитесь к врачу.",
+        "Не давайте детям аспирин, строго соблюдайте дозировки."
+      ]
+    },
+    {
+      "slug": "homiladorlikda-gripp",
+      "category": "homiladorlik",
+      "title_uz": "Homiladorlik davrida gripp",
+      "title_ru": "Грипп при беременности",
+      "summary_uz": "Homilador ayollar asoratlar xavfi guruhiga kiradi. Emlash va o'z vaqtida davolanish muhim.",
+      "summary_ru": "Беременные относятся к группе риска осложнений. Важны вакцинация и своевременное лечение.",
+      "body_uz": "Homiladorlikda immunitet o'zgaradi, shuning uchun gripp og'irroq kechishi mumkin.\n\n- Gripp vaksinasi homiladorlikning istalgan davrida xavfsiz deb hisoblanadi — akusher-ginekolog bilan maslahatlashing\n- Kasallik belgilari paydo bo'lsa, kutmasdan shifokorga murojaat qiling\n- Yuqori harorat homila uchun xavfli, uni o'zboshimchalik bilan emas, shifokor tavsiyasi bilan tushiring\n- Hech qanday dorini (shu jumladan o'simlik vositalarini) shifokorsiz qabul qilmang\n\nZudlik bilan 103: nafas qisilishi, ko'krakda og'riq, homila harakati kamayishi, qorin pastida kuchli og'riq yoki qon ketish.",
+      "body_ru": "При беременности иммунитет меняется, поэтому грипп может протекать тяжелее.\n\n- Прививка от гриппа считается безопасной на любом сроке — посоветуйтесь с акушером-гинекологом\n- При появлении симптомов не откладывайте визит к врачу\n- Высокая температура опасна для плода, сбивайте её по рекомендации врача\n- Не принимайте лекарства (включая травы) без врача\n\nСрочно 103: одышка, боль в груди, снижение шевелений плода, сильная боль внизу живота или кровотечение.",
+      "reviewer": "",
+      "reviewer_title": "",
+      "updated_at": "2026-12-09T09:35:57.687Z",
+      "id": 6,
+      "created_at": "2026-12-09T09:35:57.687Z",
+      "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=80",
+      "imageAlt_uz": "Shifokor ko‘rigi va homiladorlikda ehtiyot choralari",
+      "imageAlt_ru": "Осмотр врача и профилактика при беременности",
+      "points_uz": [
+        "Alomatlar paydo bo‘lsa, kutmasdan shifokorga murojaat qiling.",
+        "Hech qanday dorini shifokorsiz qabul qilmang.",
+        "Gripp vaksinasi homiladorlikda xavfsiz — ginekolog bilan maslahatlashing."
+      ],
+      "points_ru": [
+        "При первых симптомах не откладывайте визит к врачу.",
+        "Не принимайте лекарства без назначения врача.",
+        "Вакцинация безопасна при беременности — обсудите с гинекологом."
+      ]
+    },
+    {
+      "slug": "gripp-dorilari",
+      "category": "dorilar",
+      "title_uz": "Gripp dorilari: nimani bilish kerak",
+      "title_ru": "Лекарства от гриппа: что нужно знать",
+      "summary_uz": "Antibiotik, harorat tushiruvchi va virusga qarshi vositalar haqida asosiy qoidalar.",
+      "summary_ru": "Основные правила про антибиотики, жаропонижающие и противовирусные средства.",
+      "body_uz": "- Antibiotiklar virusga ta'sir qilmaydi. Ular faqat shifokor bakterial asorat aniqlaganda yoziladi.\n- Harorat tushiruvchi (paratsetamol, ibuprofen) — faqat yo'riqnomadagi dozada. 38.5°C gacha odatda tushirish shart emas, ahvolga qarab.\n- Virusga qarshi vositalar (masalan, oseltamivir) kasallikning dastlabki 48 soatida samaraliroq; faqat shifokor tavsiyasi bilan.\n- Burun tomchilari 5–7 kundan ortiq ishlatilmasin.\n- Bolalar, homiladorlar va surunkali kasalligi borlar dori tanlashda albatta shifokor bilan maslahatlashsin.\n\nDori yo'riqnomasini o'qing va muddati o'tgan dorini ishlatmang.",
+      "body_ru": "- Антибиотики не действуют на вирусы. Их назначает только врач при бактериальных осложнениях.\n- Жаропонижающие (парацетамол, ибупрофен) — только в дозе по инструкции. До 38,5°C обычно сбивать не нужно, ориентируйтесь на самочувствие.\n- Противовирусные (например, осельтамивир) эффективнее в первые 48 часов болезни; только по назначению врача.\n- Капли в нос не применять дольше 5–7 дней.\n- Детям, беременным и хроникам подбирать лекарства только с врачом.\n\nЧитайте инструкцию и не используйте просроченные препараты.",
+      "reviewer": "",
+      "reviewer_title": "",
+      "updated_at": "2026-12-09T09:35:57.687Z",
+      "id": 7,
+      "created_at": "2026-12-09T09:35:57.687Z",
+      "image": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80",
+      "imageAlt_uz": "Dorilar va harorat tushiruvchi vositalar haqida eslatma",
+      "imageAlt_ru": "Лекарства и памятка по жаропонижающим",
+      "points_uz": [
+        "Antibiotiklar viruslarga ta’sir qilmaydi.",
+        "Harorat tushiruvchilarni faqat yo‘riqnomadagi dozada iching.",
+        "Burun tomchilarini 5–7 kundan ortiq ishlatmang."
+      ],
+      "points_ru": [
+        "Антибиотики не действуют на вирусы.",
+        "Принимайте жаропонижающие строго по дозировке.",
+        "Не используйте капли в нос дольше 5–7 дней."
+      ]
+    }
+  ],
+  "questions": [],
+  "settings": {
+    "headerImage": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80",
+    "headerAlt_uz": "Gripp.uz tibbiy portal banneri",
+    "headerAlt_ru": "Баннер медицинского портала Gripp.uz"
+  },
+  "seq": {
+    "articles": 7,
+    "questions": 0
+  }
+}

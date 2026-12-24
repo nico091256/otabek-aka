@@ -1,0 +1,164 @@
+{
+  "articles": [
+    {
+      "slug": "fond-haqida",
+      "category": "yangilik",
+      "image": "",
+      "imageAlt_uz": "",
+      "imageAlt_ru": "",
+      "points_uz": [
+        "Har bir so‘m bolalarning davolanishiga yo‘naltiriladi.",
+        "Hisobotlar ochiq e’lon qilinadi.",
+        "Yordam so‘rab murojaat qilish mumkin."
+      ],
+      "points_ru": [
+        "Каждый сум направляется на лечение детей.",
+        "Отчёты публикуются открыто.",
+        "Можно обратиться за помощью."
+      ],
+      "title_uz": "Ezgu Amal fondi nima va qanday ishlaydi?",
+      "title_ru": "Что такое фонд «Эзгу амал» и как он работает?",
+      "summary_uz": "Fond og‘ir kasal bolalarning operatsiya, dori-darmon va reabilitatsiya xarajatlarini xayriyalar hisobidan qoplaydi.",
+      "summary_ru": "Фонд за счёт пожертвований покрывает расходы на операции, лекарства и реабилитацию тяжелобольных детей.",
+      "body_uz": "Bu namunaviy matn. Admin paneldan fondning haqiqiy tavsifi bilan almashtiring.\n\nQanday ishlaydi:\n- Ota-onalar ariza qoldiradi va tibbiy hujjatlarni taqdim etadi\n- Fond hujjatlarni tekshiradi\n- Bola kartochkasi saytga joylanadi\n- Mablag‘ yig‘ilgach to‘g‘ridan-to‘g‘ri klinikaga o‘tkaziladi\n- Chek va hisobot e’lon qilinadi",
+      "body_ru": "Это примерный текст. Замените его настоящим описанием фонда в админ-панели.\n\nКак это работает:\n- Родители оставляют заявку и предоставляют медицинские документы\n- Фонд проверяет документы\n- Карточка ребёнка публикуется на сайте\n- Собранные средства переводятся напрямую клинике\n- Публикуются чеки и отчёт",
+      "reviewer": "",
+      "reviewer_title": "",
+      "updated_at": "2026-12-14T09:59:12.136Z",
+      "id": 8,
+      "created_at": "2026-12-14T09:59:12.137Z"
+    },
+    {
+      "slug": "oylik-hisobot-namuna",
+      "category": "hisobot",
+      "image": "",
+      "imageAlt_uz": "",
+      "imageAlt_ru": "",
+      "points_uz": [
+        "Yig‘ilgan va sarflangan mablag‘.",
+        "Yordam olgan bolalar soni.",
+        "Chek va hujjatlar."
+      ],
+      "points_ru": [
+        "Собранные и потраченные средства.",
+        "Число детей, получивших помощь.",
+        "Чеки и документы."
+      ],
+      "title_uz": "Oylik hisobot (namuna)",
+      "title_ru": "Ежемесячный отчёт (пример)",
+      "summary_uz": "Har oy fond yig‘ilgan va sarflangan mablag‘lar bo‘yicha ochiq hisobot e’lon qiladi.",
+      "summary_ru": "Каждый месяц фонд публикует открытый отчёт о собранных и потраченных средствах.",
+      "body_uz": "Bu namunaviy hisobot. Haqiqiy raqamlar va cheklarni admin panel orqali qo‘shing.",
+      "body_ru": "Это примерный отчёт. Добавьте реальные цифры и чеки через админ-панель.",
+      "reviewer": "",
+      "reviewer_title": "",
+      "updated_at": "2026-12-14T09:59:12.137Z",
+      "id": 9,
+      "created_at": "2026-12-14T09:59:12.137Z"
+    },
+    {
+      "slug": "muvaffaqiyat-tarixi-namuna",
+      "category": "tarix",
+      "image": "",
+      "imageAlt_uz": "",
+      "imageAlt_ru": "",
+      "points_uz": [
+        "Operatsiya muvaffaqiyatli o‘tdi.",
+        "Bola sog‘ayib bormoqda."
+      ],
+      "points_ru": [
+        "Операция прошла успешно.",
+        "Ребёнок идёт на поправку."
+      ],
+      "title_uz": "Muvaffaqiyat tarixi (namuna)",
+      "title_ru": "История успеха (пример)",
+      "summary_uz": "Sizning yordamingiz tufayli sog‘ayib ketgan bolalar haqida hikoyalar shu yerda bo‘ladi.",
+      "summary_ru": "Здесь будут истории детей, выздоровевших благодаря вашей помощи.",
+      "body_uz": "Bu namunaviy matn. Ota-onalar roziligi bilan haqiqiy hikoyalarni qo‘shing.",
+      "body_ru": "Это примерный текст. Добавляйте реальные истории с согласия родителей.",
+      "reviewer": "",
+      "reviewer_title": "",
+      "updated_at": "2026-12-14T09:59:12.138Z",
+      "id": 10,
+      "created_at": "2026-12-14T09:59:12.138Z"
+    }
+  ],
+  "questions": [],
+  "children": [
+    {
+      "image": "",
+      "status": "active",
+      "slug": "namuna-bola-1",
+      "name": "Namuna Bola 1",
+      "age": 5,
+      "city": "Toshkent",
+      "goal": 60000000,
+      "raised": 38000000,
+      "urgent": true,
+      "demo": true,
+      "diagnosis_uz": "Yurak nuqsoni — operatsiya kerak",
+      "diagnosis_ru": "Порок сердца — нужна операция",
+      "story_uz": "Bu namunaviy (demo) kartochka. Admin paneldan o‘chirib, haqiqiy bolalarni qo‘shing.",
+      "story_ru": "Это демо-карточка. Удалите её в админ-панели и добавьте реальных детей.",
+      "id": 1,
+      "created_at": "2026-12-14T09:59:12.141Z"
+    },
+    {
+      "image": "",
+      "status": "active",
+      "slug": "namuna-bola-2",
+      "name": "Namuna Bola 2",
+      "age": 8,
+      "city": "Samarqand",
+      "goal": 45000000,
+      "raised": 12000000,
+      "urgent": false,
+      "demo": true,
+      "diagnosis_uz": "Reabilitatsiya kursi",
+      "diagnosis_ru": "Курс реабилитации",
+      "story_uz": "Bu namunaviy (demo) kartochka.",
+      "story_ru": "Это демо-карточка.",
+      "id": 2,
+      "created_at": "2026-12-14T09:59:12.142Z"
+    },
+    {
+      "image": "",
+      "status": "active",
+      "slug": "namuna-bola-3",
+      "name": "Namuna Bola 3",
+      "age": 3,
+      "city": "Buxoro",
+      "goal": 30000000,
+      "raised": 30000000,
+      "urgent": false,
+      "demo": true,
+      "diagnosis_uz": "Dori-darmon bilan davolash",
+      "diagnosis_ru": "Лекарственное лечение",
+      "story_uz": "Bu namunaviy (demo) kartochka — maqsad bajarilgan.",
+      "story_ru": "Это демо-карточка — цель достигнута.",
+      "id": 3,
+      "created_at": "2026-12-14T09:59:12.142Z"
+    }
+  ],
+  "settings": {
+    "headerImage": "",
+    "headerAlt_uz": "Gripp.uz tibbiy portal banneri",
+    "headerAlt_ru": "Баннер медицинского портала Gripp.uz",
+    "card": "0000 0000 0000 0000",
+    "cardOwner": "Ezgu Amal xayriya fondi",
+    "bank": "",
+    "paymeUrl": "",
+    "clickUrl": "",
+    "phone": "+998 00 000 00 00",
+    "telegram": "",
+    "instagram": "",
+    "address": "Toshkent, O‘zbekiston",
+    "helpedCount": "0",
+    "spentTotal": "0"
+  },
+  "seq": {
+    "articles": 10,
+    "questions": 0,
+    "children": 3
+  }
+}
